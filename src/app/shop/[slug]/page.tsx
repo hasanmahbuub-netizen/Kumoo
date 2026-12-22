@@ -2,10 +2,15 @@ import { cache } from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ProductDetailsClient } from '@/components/product/ProductDetailsClient';
-import { getProductBySlug, getRelatedProducts } from '@/lib/products';
+import { getListedProducts, getProductBySlug, getRelatedProducts } from '@/lib/products';
 import { SITE_URL } from '@/lib/site';
 
 export const dynamic = 'force-dynamic';
+
+/** Only used by the static copy; with a server, product pages are made on request. */
+export async function generateStaticParams() {
+  return (await getListedProducts()).map(({ slug }) => ({ slug }));
+}
 
 type Props = { params: Promise<{ slug: string }> };
 const loadProduct = cache(getProductBySlug);

@@ -1,3 +1,4 @@
+import path from 'node:path';
 import type { NextConfig } from 'next';
 
 const isDev = process.env.NODE_ENV === 'development';
@@ -16,6 +17,14 @@ const csp = [
   "frame-ancestors 'none'",
   ...(process.env.VERCEL ? ['upgrade-insecure-requests'] : []),
 ].join('; ');
+
+/** scripts/publish-pages.mjs builds the copy without a server from the .pages folder. */
+const staticConfig: NextConfig = {
+  output: 'export',
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH,
+  images: { unoptimized: true },
+  turbopack: { root: path.resolve('..') },
+};
 
 const config: NextConfig = {
   poweredByHeader: false,
@@ -45,4 +54,4 @@ const config: NextConfig = {
   },
 };
 
-export default config;
+export default process.env.NEXT_PUBLIC_STATIC_SITE === 'true' ? staticConfig : config;

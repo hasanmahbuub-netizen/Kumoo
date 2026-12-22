@@ -12,6 +12,7 @@ import { toast } from 'sonner';
 import { Loader2, Tag, X } from 'lucide-react';
 import { useCartStore } from '@/store/cart';
 import { DELIVERY_ZONES } from '@/lib/delivery';
+import { IS_STATIC } from '@/lib/site';
 import { submitOrder, validatePromoCode } from '@/app/actions/orders';
 
 export function CartClient() {
@@ -461,44 +462,46 @@ Please confirm my order.`;
                   </span>
                   Add More Items
                 </Link>
-                <div className="mb-6 pt-6 border-t border-[#DCD5E6]">
-                  {activePromo ? (
-                    <div className="flex items-center justify-between p-3 bg-mint/10 border-[1.5px] border-mint/30 rounded-xl bg-white shadow-sm">
-                      <div className="flex items-center gap-2 text-mint font-bold text-[13px]">
-                        <Tag className="w-4 h-4" />
-                        {activePromo.code}
-                        {' applied (-'}
-                        {activePromo.discount}%)
+                {!IS_STATIC && (
+                  <div className="mb-6 pt-6 border-t border-[#DCD5E6]">
+                    {activePromo ? (
+                      <div className="flex items-center justify-between p-3 bg-mint/10 border-[1.5px] border-mint/30 rounded-xl bg-white shadow-sm">
+                        <div className="flex items-center gap-2 text-mint font-bold text-[13px]">
+                          <Tag className="w-4 h-4" />
+                          {activePromo.code}
+                          {' applied (-'}
+                          {activePromo.discount}%)
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => setActivePromo(null)}
+                          className="text-mint hover:text-rose transition-colors p-1"
+                          aria-label="Remove promo code"
+                        >
+                          <X className="w-4 h-4" />
+                        </button>
                       </div>
-                      <button
-                        type="button"
-                        onClick={() => setActivePromo(null)}
-                        className="text-mint hover:text-rose transition-colors p-1"
-                        aria-label="Remove promo code"
-                      >
-                        <X className="w-4 h-4" />
-                      </button>
-                    </div>
-                  ) : (
-                    <div className="flex gap-2">
-                      <input
-                        type="text"
-                        placeholder="Gift or Promo Code"
-                        className="input-clean bg-white flex-grow uppercase text-[13px] border-[#DCD5E6] focus:border-kumo-dark focus:ring-1 focus:ring-charcoal"
-                        value={promoInput}
-                        onChange={(event) => setPromoInput(event.target.value)}
-                      />
-                      <button
-                        type="button"
-                        onClick={applyPromo}
-                        disabled={applyingPromo || !promoInput.trim()}
-                        className="btn-secondary px-5 shrink-0 bg-kumo-dark text-white hover:bg-kumo-dark/90 border-transparent shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
-                      >
-                        {applyingPromo ? <Loader2 className="w-4 h-4 animate-spin" /> : 'Apply'}
-                      </button>
-                    </div>
-                  )}
-                </div>
+                    ) : (
+                      <div className="flex gap-2">
+                        <input
+                          type="text"
+                          placeholder="Gift or Promo Code"
+                          className="input-clean bg-white flex-grow uppercase text-[13px] border-[#DCD5E6] focus:border-kumo-dark focus:ring-1 focus:ring-charcoal"
+                          value={promoInput}
+                          onChange={(event) => setPromoInput(event.target.value)}
+                        />
+                        <button
+                          type="button"
+                          onClick={applyPromo}
+                          disabled={applyingPromo || !promoInput.trim()}
+                          className="btn-secondary px-5 shrink-0 bg-kumo-dark text-white hover:bg-kumo-dark/90 border-transparent shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                        >
+                          {applyingPromo ? <Loader2 className="w-4 h-4 animate-spin" /> : 'Apply'}
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                )}
                 <div className="space-y-4 pt-6 border-t-[1.5px] border-[#DCD5E6] border-dashed">
                   <div className="flex justify-between text-kumo-dark text-[14px] font-bold">
                     <span>Subtotal</span>

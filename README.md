@@ -41,7 +41,17 @@ If you change the words in the diary, change `src/components/home/diary-pages.ts
 
 Uploaded photos are stored in the database, so a database backup includes them.
 
-## Put it online
+## Publish the shop on GitHub Pages
+
+```bash
+npm run publish:pages
+```
+
+This publishes https://hasanmahbuub-netizen.github.io/Kumoo/ with the products currently in `/admin` on your computer.
+Run it again after changing products or code. GitHub Pages can't run a server, so that copy has no Command Center,
+no saved orders and no promo codes: customers send their order on WhatsApp.
+
+## Put it online with the Command Center
 
 1. Create a libSQL database (for example at turso.tech) and copy its URL and token.
 2. Push this folder to a Git repository and import it in Vercel.

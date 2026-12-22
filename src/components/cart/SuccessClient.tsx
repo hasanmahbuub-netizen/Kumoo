@@ -8,6 +8,7 @@ import { useSearchParams } from 'next/navigation';
 import { ArrowRight } from 'lucide-react';
 import { Tape } from '@/components/craft/Tape';
 import { YarnPath } from '@/components/craft/YarnPath';
+import { BASE_PATH, IS_STATIC } from '@/lib/site';
 
 function OrderSummary({ order }: { order: RecentOrder }) {
   const pieces = order.items?.reduce((sum, item) => sum + item.quantity, 0) ?? 0;
@@ -84,7 +85,7 @@ export function SuccessClient() {
   const whatsappUrl = order?.whatsappUrl?.startsWith('https://wa.me/')
     ? order.whatsappUrl
     : `https://wa.me/8801782656374?text=${encodeURIComponent(`Hello KUMO! My order number is #${orderNumber}.`)}`;
-  const orderImage = order?.image && /^\/(products|media)\//.test(order.image) ? order.image : null;
+  const orderImage = order?.image && /^\/(products|media)\//.test(order.image.slice(BASE_PATH.length)) ? order.image : null;
   useEffect(() => {
     const e = sessionStorage.getItem('recentOrder');
     if (e)
@@ -116,19 +117,31 @@ export function SuccessClient() {
           )}
         </div>
         <div className="receipt px-6 sm:px-10 pt-12 pb-[52px] text-center">
-          <p className="text-kumo-terracotta font-handwriting font-bold text-[20px] mb-1 -rotate-1">Order confirmed!</p>
+          <p className="text-kumo-terracotta font-handwriting font-bold text-[20px] mb-1 -rotate-1">
+            {IS_STATIC ? 'One last step!' : 'Order confirmed!'}
+          </p>
           <h1 className="font-display font-bold text-[36px] sm:text-[42px] leading-tight text-kumo-dark mb-3">
-            You&apos;re All Set! 💜
+            {IS_STATIC ? 'Send us your order' : <>You&apos;re All Set! 💜</>}
           </h1>
           <p className="text-kumo-dark/80 font-medium text-base mb-2 leading-relaxed">
-            Order <strong className="text-kumo-dark">#{orderNumber}</strong> is safely in our hands.
+            {IS_STATIC ? (
+              <>
+                Order <strong className="text-kumo-dark">#{orderNumber}</strong> reaches us when you send it on WhatsApp.
+              </>
+            ) : (
+              <>
+                Order <strong className="text-kumo-dark">#{orderNumber}</strong> is safely in our hands.
+              </>
+            )}
           </p>
           <p className="text-kumo-dark/70 font-medium text-[15px] mb-6 leading-relaxed">
-            Your order is being lovingly prepared. We&apos;ll wrap it with care and send it your way.
+            {IS_STATIC
+              ? 'Your message is already written. Tap the button, press send, and we’ll confirm it there.'
+              : 'Your order is being lovingly prepared. We’ll wrap it with care and send it your way.'}
           </p>
           {order && <OrderSummary order={order} />}
           <a href={whatsappUrl} className="btn-primary w-full py-5 text-lg flex items-center justify-center gap-3">
-            <span>Continue to WhatsApp</span>
+            <span>{IS_STATIC ? 'Send order on WhatsApp' : 'Continue to WhatsApp'}</span>
             <ArrowRight aria-hidden="true" size={20} strokeWidth={2.5} />
           </a>
           <Link
