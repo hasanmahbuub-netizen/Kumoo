@@ -1,0 +1,277 @@
+@import 'tailwindcss';
+
+/* Room for a side-by-side layout: upright tablets are wide but use the stacked phone layout. */
+@custom-variant wide (@media (min-width: 768px) and (min-aspect-ratio: 1/1));
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-display: Georgia, var(--font-serif-fallback), 'Times New Roman', serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-handwriting: var(--font-marker), 'Comic Sans MS', cursive;
+  --font-cursive: var(--font-pen), 'Segoe Script', cursive;
+
+  --color-kumo-canvas: #f2eef5;
+  --color-kumo-dark: #1a1826;
+  --color-kumo-terracotta: #2e7080;
+  --color-kumo-coral: #e8e2f0;
+  --color-kumo-lavender: #f5e6f0;
+  --color-kumo-offwhite: #f6f4f9;
+  --color-kumo-gold: #c9a227;
+  --color-kumo-text: #211f2d;
+  --color-kumo-border: #dcd5e6;
+
+  /* Careful: these are pixel values, so p-8 is 8px and gap-24 is 24px. The other steps
+     (p-6, p-10, p-12...) keep Tailwind's usual 4px scale. */
+  --spacing-8: 8px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-96: 96px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  --shadow-soft: 0 16px 40px -8px rgba(26, 24, 38, 0.08), 0 6px 16px -4px rgba(26, 24, 38, 0.04);
+  --shadow-lift: 0 24px 48px -12px rgba(26, 24, 38, 0.15), 0 12px 24px -8px rgba(26, 24, 38, 0.1);
+}
+
+@layer base {
+  :root {
+    --bg-canvas: var(--color-kumo-canvas);
+    --text-main: var(--color-kumo-text);
+  }
+  *,
+  ::before,
+  ::after {
+    box-sizing: border-box;
+    border-color: var(--color-kumo-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    font-size: 100%;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overscroll-behavior-y: none;
+    background-color: var(--bg-canvas);
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, rgba(0, 0, 0, 0.03) 100%);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.75;
+    letter-spacing: 0.005em;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-kumo-terracotta);
+    outline-offset: 3px;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    color: var(--color-kumo-dark);
+    letter-spacing: -0.02em;
+  }
+  a, button, [role='button'], input, select, textarea {
+    touch-action: manipulation;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+}
+
+@layer components {
+  .layout-container {
+    @apply w-full max-w-[1200px] mx-auto px-6 sm:px-10 md:px-16;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-kumo-dark text-kumo-canvas font-display font-medium px-8 py-4 rounded-full shadow-soft transition-all duration-300;
+  }
+  .btn-primary:hover {
+    @apply bg-kumo-terracotta text-white shadow-lift;
+    transform: translateY(-2px);
+  }
+  .btn-primary:active {
+    transform: translateY(0);
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center w-14 h-14 bg-white border border-kumo-border text-kumo-dark font-medium rounded-md shadow-soft transition-all duration-300;
+  }
+  .btn-secondary:hover {
+    @apply border-kumo-terracotta text-kumo-terracotta shadow-lift;
+    transform: translateY(-2px);
+  }
+  .btn-pill {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-full border border-kumo-border bg-white/50 backdrop-blur-sm text-xs font-bold uppercase tracking-[0.18em] transition-colors;
+  }
+  .input-clean {
+    @apply w-full bg-white border border-kumo-border rounded-2xl px-6 py-4 font-body text-base text-kumo-dark placeholder:text-kumo-text/60 focus:outline-none focus:border-kumo-terracotta transition-all;
+  }
+  .polaroid-card {
+    @apply p-3 pb-12 border shadow-soft transition-all duration-500 ease-out;
+    background-color: #fbf9fc;
+    border-color: #dcd5e6;
+  }
+  .polaroid-card:hover {
+    @apply shadow-lift;
+    transform: rotate(-1deg) scale(1.02) translateY(-2px);
+  }
+  .lined-paper {
+    background-color: #f6f4f9;
+    background-image:
+      linear-gradient(90deg, transparent 48px, #9f93c9 48px, #9f93c9 50px, transparent 50px),
+      repeating-linear-gradient(transparent, transparent 31px, rgba(33, 31, 45, 0.06) 31px, rgba(33, 31, 45, 0.06) 32px);
+    background-size: 100% 32px;
+    padding-left: 64px !important;
+  }
+  /* Till-roll paper with a torn, zigzag end. */
+  .receipt {
+    position: relative;
+    isolation: isolate;
+    filter: drop-shadow(0 18px 28px rgba(26, 24, 38, 0.13));
+  }
+  .receipt::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(#fff, #fdfcff);
+    mask:
+      linear-gradient(#000 0 0) top / 100% calc(100% - 9px) no-repeat,
+      conic-gradient(from -45deg at 50% 100%, transparent 90deg, #000 0) bottom / 18px 9px repeat-x;
+  }
+  /* A loose notebook page with real holes: the mask cuts them, the wrapper's shadow follows. */
+  .punched-sheet {
+    filter: drop-shadow(0 14px 22px rgba(26, 24, 38, 0.13)) drop-shadow(0 1px 1px rgba(26, 24, 38, 0.12));
+  }
+  .punched-sheet::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent 47px, #b9a9dd 47px 49px, transparent 49px), #fff;
+    mask: radial-gradient(circle at 24px 50%, transparent 8px, #000 8.6px) 0 0 / 100% 72px;
+  }
+  .note-lines {
+    background: linear-gradient(transparent 32px, #00000014 32px 33px, transparent 33px) 0 0 / 100% 40px;
+  }
+  .paper-grain {
+    position: absolute;
+    inset: 0;
+    opacity: 0.3;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  /* Washi tape: torn ends, paper fibres and a little light along the top edge. */
+  .tape {
+    background:
+      repeating-linear-gradient(92deg, rgb(255 255 255 / 0.16) 0 2px, transparent 2px 5px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.4), transparent 22%, transparent 80%, rgb(33 31 45 / 0.07)),
+      var(--tape);
+    filter: drop-shadow(0 1px 2px rgb(33 31 45 / 0.2));
+    clip-path: polygon(
+      0 4%, 3% 12%, 1% 22%, 4% 31%, 1% 42%, 3% 52%, 0 63%, 4% 74%, 1% 85%, 3% 100%,
+      98% 100%, 100% 88%, 97% 77%, 99% 66%, 96% 56%, 99% 45%, 97% 33%, 100% 22%, 97% 11%, 99% 0
+    );
+  }
+  .ruled-paper {
+    background-color: #f6f4f9;
+    background-image: repeating-linear-gradient(transparent, transparent 31px, rgba(33, 31, 45, 0.06) 31px, rgba(33, 31, 45, 0.06) 32px);
+    background-size: 100% 32px;
+  }
+}
+
+@utility z-15 {
+  z-index: 15;
+}
+@utility delay-0 {
+  transition-delay: 0s;
+}
+@utility delay-80 {
+  transition-delay: 80ms;
+}
+@utility delay-160 {
+  transition-delay: 160ms;
+}
+
+@layer utilities {
+  .active-squish {
+    @apply transition-transform duration-150 ease-out active:scale-95;
+  }
+  .animate-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+      opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .animate-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float-y {
+  0% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+.anim-float-y {
+  animation: float-y 3s ease-in-out infinite alternate;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 35s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* A plushie's photo grows from the shop floor into its own page, and back. */
+::view-transition-group(.morph) {
+  animation-duration: 480ms;
+  animation-timing-function: cubic-bezier(0.3, 0.9, 0.3, 1);
+}
+::view-transition-old(.morph),
+::view-transition-new(.morph) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--color-kumo-canvas); }
+::-webkit-scrollbar-thumb { background: var(--color-kumo-border); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-kumo-terracotta); }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-up { opacity: 1 !important; transition: none !important; transform: none !important; }
+  .anim-float-y, .animate-marquee { animation: none !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+@media (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body { cursor: url('/cursors/crochet-hook.svg') 2 2, auto; }
+  a, button, [role='button'], input, select, textarea, .cursor-pointer {
+    cursor: url('/cursors/crochet-hook-active.svg') 2 2, pointer !important;
+  }
+}
+
+/* The crochet hook stands in for the arrow (CrochetCursor.tsx). Text fields keep the normal cursor. */
+html.crocheting,
+html.crocheting *:not(input, textarea, select, option, iframe, [contenteditable]) {
+  cursor: none !important;
+}

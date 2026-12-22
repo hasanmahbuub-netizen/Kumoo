@@ -1,0 +1,71 @@
+/* The desk is one 3:2 picture. Wide screens crop its top and bottom; phones zoom in on one page. */
+.window {
+  position: relative;
+  overflow: hidden;
+  height: 158vw;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+  mask-image: linear-gradient(to bottom, transparent, #000 9%, #000 93%, transparent);
+}
+.window:active {
+  cursor: grabbing;
+}
+.desk {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 237vw;
+  aspect-ratio: 3 / 2;
+  transform: translateX(calc(-1 * var(--page-x)));
+  transition: transform 0.85s cubic-bezier(0.45, 0, 0.15, 1);
+}
+.desk[data-side='left'] {
+  --page-x: 26vw;
+}
+.desk[data-side='right'] {
+  --page-x: 112vw;
+}
+.spread {
+  object-fit: cover;
+  opacity: 0;
+}
+.spread[data-shown='true'] {
+  opacity: 1;
+}
+/* Matches REGION in blender/diary.py: the part of the desk that changes while a page turns. */
+.turn {
+  /* The turning page's shadow reaches past the film, so let it fade out instead of being cut. */
+  mask-image: linear-gradient(to top, transparent, #000 9%);
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 0;
+  bottom: 6%;
+  width: 76%;
+  height: 94%;
+  object-fit: fill;
+  opacity: 0;
+  pointer-events: none;
+}
+.turn[data-active='true'] {
+  opacity: 1;
+}
+
+@media (min-width: 768px) {
+  .window {
+    height: min(66.67vw, max(108svh, 54vw));
+  }
+  .desk {
+    --page-x: 0px !important;
+    width: 100%;
+    top: 50%;
+    transform: translateY(-51%);
+    transition: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .desk {
+    transition: none;
+  }
+}

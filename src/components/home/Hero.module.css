@@ -1,0 +1,212 @@
+/* Three things share the picture and none may touch another: the letters stand on the floor, and the
+   space above them (--sky) is split between the words and the swing. */
+.hero {
+  --u: min(10.55vw, (100svh - 420px) / 6.1);
+  --floor: 34px;
+  --rows: 6.02;
+  --gap: 20px;
+  --sky: calc(max(100svh, 700px) - var(--floor) - var(--u) * var(--rows) - var(--gap));
+  --swing: min(37vw, var(--sky) * 0.62);
+  min-height: 700px;
+}
+.words {
+  position: absolute;
+  z-index: 20;
+  top: 28px;
+  left: 20px;
+  width: 52vw;
+  height: calc(var(--sky) - 28px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(22px, 4svh, 40px);
+}
+.words h1 {
+  font-size: clamp(24px, min(7.7vw, var(--sky) * 0.09), 80px);
+}
+.swing {
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  right: 1vw;
+  width: var(--swing);
+  height: var(--sky);
+  animation: arrive 1.1s cubic-bezier(0.25, 1.2, 0.4, 1) backwards;
+}
+.pendulum,
+.sway {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% -30%;
+}
+.sway {
+  animation: sway 5.5s ease-in-out infinite alternate;
+}
+.seat {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  aspect-ratio: 8 / 9;
+}
+.ropes {
+  position: absolute;
+  left: 0;
+  bottom: calc(var(--swing) * 9 / 8 - 1px);
+  width: 100%;
+  height: 130svh;
+  background: url('/render/hero/ropes.webp') bottom / 100% auto repeat-y;
+}
+.push {
+  position: absolute;
+  inset: auto 14% 7%;
+  height: calc(var(--swing) * 0.85);
+  border-radius: 40%;
+}
+.moo {
+  position: absolute;
+  left: 72%;
+  bottom: calc(var(--swing) * 0.98);
+  transform-origin: 0 100%;
+}
+
+/* The wordmark is laid out in yarn units: letters are 3 units tall, --u is one unit on screen. */
+.stage {
+  position: absolute;
+  z-index: 15;
+  left: 50%;
+  bottom: var(--floor);
+  width: calc(var(--u) * 8.85);
+  height: calc(var(--u) * 6.4);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.piece {
+  position: absolute;
+  width: calc(var(--u) * 4.4);
+  height: calc(var(--u) * 4.4);
+  left: calc(var(--u) * (var(--mx) - 2.2));
+  bottom: calc(var(--u) * (var(--my) - 0.62));
+  z-index: var(--mz, 1);
+  transform-origin: 50% 14%;
+}
+.piece > img,
+.piece > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.squash {
+  transform-origin: 50% 86%;
+}
+/* Only the letter itself reacts to the pointer, not the clear space around it. */
+.hit {
+  position: absolute;
+  inset: 18% 17% 14%;
+  pointer-events: auto;
+}
+.piece:has(.hit:hover) > .squash {
+  animation: squeeze 0.75s cubic-bezier(0.3, 0.7, 0.3, 1);
+}
+.thread {
+  position: absolute;
+  z-index: 2;
+  bottom: -40px;
+  left: calc(var(--u) * 4.6);
+  width: calc(var(--u) * 4);
+  height: 62px;
+  overflow: visible;
+}
+
+@media (min-width: 768px) and (min-aspect-ratio: 1/1) {
+  .hero {
+    --u: clamp(46px, min(6.35vw, (100svh - 530px) / 3.1), 150px);
+    --floor: 48px;
+    --rows: 3;
+    --gap: 34px;
+    --swing: clamp(230px, min(25vw, var(--sky) * 0.62), 460px);
+    min-height: 720px;
+  }
+  .swing {
+    right: auto;
+    left: calc(76% - var(--swing) / 2);
+  }
+  .words {
+    --left: max(28px, 50vw - var(--u) * 7.2);
+    left: var(--left);
+    /* Stops short of the rope, with room for it to swing. */
+    width: calc(76vw - var(--swing) / 2 - var(--left) - 36px);
+    top: 32px;
+    height: calc(var(--sky) - 32px);
+  }
+  .words h1 {
+    font-size: clamp(38px, min(5.4vw, var(--sky) * 0.165), 112px);
+  }
+  .stage {
+    width: calc(var(--u) * 14.65);
+    height: calc(var(--u) * 3.2);
+  }
+  .piece {
+    left: calc(var(--u) * (var(--x) - 2.2));
+    bottom: calc(var(--u) * -0.62);
+    z-index: var(--z, 1);
+  }
+  .thread {
+    left: calc(var(--u) * 10.4);
+    bottom: -52px;
+    height: 78px;
+  }
+}
+
+@keyframes squeeze {
+  0% { transform: none; }
+  25% { transform: scale(1.09, 0.88); }
+  48% { transform: scale(0.95, 1.07); }
+  70% { transform: scale(1.03, 0.97); }
+  100% { transform: none; }
+}
+/* The opening (see Opening.tsx): while the ball rolls in, the rest waits; when it lands, everything joins it. */
+html[data-opening='roll'] .swing { animation: none; transform: translateY(-105%); }
+html[data-opening='land'] .lastO { opacity: 0; }
+html[data-opening='set'] .lastO { animation: squeeze 0.6s cubic-bezier(0.3, 0.7, 0.3, 1); }
+html:is([data-opening='land'], [data-opening='set']) .letter {
+  transform-origin: 50% 86%;
+  animation: stand 0.85s calc(0.12s + var(--turn) * 0.11s) both;
+}
+html:is([data-opening='land'], [data-opening='set']) .teal {
+  animation: unroll 0.75s 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+}
+html:is([data-opening='land'], [data-opening='set']) .thread { animation: appear 0.3s 0.75s both; }
+html:is([data-opening='land'], [data-opening='set']) .swing { animation-delay: 0.35s; }
+html:is([data-opening='land'], [data-opening='set']) .words { animation: rise 0.7s 0.45s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+
+@keyframes stand {
+  0% { transform: perspective(900px) rotateX(-94deg); opacity: 0; animation-timing-function: cubic-bezier(0.5, 0, 0.7, 0.6); }
+  12% { opacity: 1; }
+  46% { transform: perspective(900px) rotateX(16deg) scale(0.97, 1.05); }
+  68% { transform: perspective(900px) rotateX(-7deg) scale(1.03, 0.96); }
+  86% { transform: perspective(900px) rotateX(3deg); }
+  100% { transform: none; }
+}
+@keyframes unroll {
+  from { transform: translateX(calc(var(--u) * 2.5)) rotate(70deg) scale(0.8); opacity: 0; }
+  20% { opacity: 1; }
+}
+@keyframes appear {
+  from { opacity: 0; }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(26px); }
+}
+@keyframes arrive {
+  from { transform: translateY(-105%); }
+}
+@keyframes sway {
+  from { transform: rotate(-0.9deg); }
+  to { transform: rotate(0.9deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .swing, .sway, .piece:has(.hit:hover) > .squash { animation: none; }
+}

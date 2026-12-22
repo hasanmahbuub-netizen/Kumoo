@@ -1,0 +1,25 @@
+.opening {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: none;
+  overflow: hidden;
+}
+html[data-opening='roll'] .opening {
+  display: block;
+  background: #f4f2f8;
+}
+html[data-opening='land'] .opening {
+  display: block;
+  pointer-events: none;
+}
+/* The ball sits in the middle of a square film, so it fills screens of any shape. */
+.film {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(max(100vw, 100svh) + 6px);
+  max-width: none;
+  height: calc(max(100vw, 100svh) + 6px);
+  transform: translate(-50%, -50%);
+}

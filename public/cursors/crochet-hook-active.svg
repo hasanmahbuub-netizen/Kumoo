@@ -1,0 +1,52 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Silver Metallic Gradient -->
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="30%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+
+    <!-- Pink Matte Silicone Gradient -->
+    <linearGradient id="pink-silicone" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F9A8D4" />
+      <stop offset="20%" stop-color="#FDF2F8" />
+      <stop offset="50%" stop-color="#EC4899" />
+      <stop offset="85%" stop-color="#BE185D" />
+      <stop offset="100%" stop-color="#9D174D" />
+    </linearGradient>
+
+    <!-- Drop Shadow (slightly larger and offset to indicate hover state) -->
+    <filter id="drop-shadow-active" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="5" dy="6" stdDeviation="4" flood-opacity="0.3" flood-color="#1E1B4B" />
+    </filter>
+  </defs>
+
+  <g transform="rotate(-40 8 8) translate(1, -2)" filter="url(#drop-shadow-active)">
+    <!-- Metal Shaft with precise crochet hook tip -->
+    <path d="M 6 24 
+             L 6 12 
+             C 6 7.5, 9 6.5, 10.5 8.5 
+             C 11 9.5, 9 10.5, 8 10.5 
+             C 7 10.5, 7.5 12.5, 8.5 13.5 
+             L 10 16
+             L 10 24 Z" fill="url(#metal)" />
+             
+    <path d="M 8 10.5 C 9 10.5, 10 9.5, 9 8.5 C 9 9, 8 9.5, 8 10.5 Z" fill="#475569" opacity="0.6" />
+
+    <!-- Sculpted Ergonomic Silicone Handle -->
+    <path d="M 4 24 
+             C 4 22, 12 22, 12 24
+             C 14 30, 14 38, 12 44
+             C 10 50, 10 52, 12 56
+             C 12 60, 4 60, 4 56
+             C 6 52, 6 50, 4 44
+             C 2 38, 2 30, 4 24 Z" fill="url(#pink-silicone)" />
+             
+    <!-- Tiny Bow tied where metal meets handle (Cyan) -->
+    <path d="M 7.5 24.5 C 1 19, -3 25, 6 26 Z" fill="#22D3EE" />
+    <path d="M 8.5 24.5 C 15 19, 19 25, 10 26 Z" fill="#22D3EE" />
+    <circle cx="8" cy="25" r="1.5" fill="#06B6D4" />
+  </g>
+</svg>

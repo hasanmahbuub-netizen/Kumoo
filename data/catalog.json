@@ -1,0 +1,382 @@
+[
+  {
+    "id": "1",
+    "name_en": "Pikachu Plushie",
+    "slug": "pikachu-plushie",
+    "description_en": "A cheerful, hand-crocheted Pikachu made with premium soft yarn. Every stitch is made with love - the perfect gift for any Pokémon fan.",
+    "price": 3000,
+    "compare_at_price": 1000,
+    "category": "plushies",
+    "collection": "anime",
+    "stock": 1,
+    "images": [
+      "/products/24730378-3746-4e7f-88e5-58a5d0d49ee4.jpg",
+      "/products/24730378-3746-4e7f-88e5-58a5d0d49ee4.jpg"
+    ],
+    "featured": true,
+    "sort_order": 1,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "2",
+    "name_en": "Totoro Plushie",
+    "slug": "totoro-plushie",
+    "description_en": "Our beloved Totoro, crocheted from the softest plush yarn. A studio Ghibli fan's dream — small enough to carry, cute enough to melt hearts.",
+    "price": 750,
+    "category": "plushies",
+    "collection": "plushies",
+    "stock": 1,
+    "images": [
+      "/products/061538e7-af87-4aac-be03-a90b068372af.jpg"
+    ],
+    "featured": true,
+    "sort_order": 2,
+    "created_at": "2026-02-24T10:04:14.599323+00:00",
+    "listed": false
+  },
+  {
+    "id": "3",
+    "name_en": "Strawberry Cow",
+    "slug": "strawberry-cow",
+    "description_en": "The internet's favorite - a pink strawberry cow crocheted with chunky premium yarn. Irresistibly huggable.",
+    "price": 950,
+    "category": "plushies",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/836512a4-3cc2-44d6-a136-2ebe41efe0e0.jpg",
+      "/products/836512a4-3cc2-44d6-a136-2ebe41efe0e0.jpg"
+    ],
+    "featured": true,
+    "sort_order": 3,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "4",
+    "name_en": "Baymax Mini",
+    "slug": "baymax-mini",
+    "description_en": "A tiny hand-crocheted Baymax with an embroidered heart. Your personal healthcare companion, pocket-sized.",
+    "price": 650,
+    "category": "plushies",
+    "collection": "characters",
+    "stock": 1,
+    "images": [
+      "/products/87c4919f-60eb-473d-879c-e9dd45f5d7f8.jpg",
+      "/products/87c4919f-60eb-473d-879c-e9dd45f5d7f8.jpg"
+    ],
+    "featured": true,
+    "sort_order": 4,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "5",
+    "name_en": "Blue Dolphin",
+    "slug": "blue-dolphin",
+    "description_en": "A playful blue dolphin crafted with vibrant yarn. Perfect for ocean lovers and anyone who needs a splash of joy.",
+    "price": 700,
+    "category": "plushies",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/7da9ee72-b8d6-4596-a624-461aabf72b10.jpg"
+    ],
+    "featured": false,
+    "sort_order": 5,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "6",
+    "name_en": "White Cow",
+    "slug": "white-cow",
+    "description_en": "A palm-sized white cow with a tiny red bow. So small, so round, so impossibly cute.",
+    "price": 450,
+    "category": "plushies",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/53ba483b-028b-43e6-b6fb-ca5e3ea41273.jpg"
+    ],
+    "featured": false,
+    "sort_order": 6,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "7",
+    "name_en": "Snorlax Keychain",
+    "slug": "snorlax-keychain",
+    "description_en": "A sleepy Snorlax keychain - crocheted in teal and white. Clip it to your bag and let him nap everywhere you go.",
+    "price": 350,
+    "category": "accessories",
+    "collection": "anime",
+    "stock": 1,
+    "images": [
+      "/products/9e28e265-e205-4b3d-a37b-d46bddd7d772.jpg"
+    ],
+    "featured": true,
+    "sort_order": 7,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "8",
+    "name_en": "Pikachu Keychain",
+    "slug": "pikachu-keychain",
+    "description_en": "A mini Pikachu keychain with rosy cheeks. Handmade crochet charm for your keys, bag, or backpack.",
+    "price": 350,
+    "category": "accessories",
+    "collection": "anime",
+    "stock": 1,
+    "images": [
+      "/products/0a42148a-b609-4339-a655-4c48e885e7bd.jpg",
+      "/products/0a42148a-b609-4339-a655-4c48e885e7bd (1).jpg"
+    ],
+    "featured": false,
+    "sort_order": 8,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "9",
+    "name_en": "Panda Cow",
+    "slug": "panda-cow",
+    "description_en": "A unique black-and-white cow plushie with panda-like markings. A collector's piece for the truly devoted.",
+    "price": 900,
+    "category": "plushies",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/b45860ae-71d9-49af-8f89-f835dc1d9ac8.jpg"
+    ],
+    "featured": false,
+    "sort_order": 9,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "10",
+    "name_en": "Sailor Character",
+    "slug": "sailor-character",
+    "description_en": "A hand-crocheted sailor character with a tiny hat and scarf. Detailed, adorable, and one-of-a-kind.",
+    "price": 550,
+    "category": "plushies",
+    "collection": "characters",
+    "stock": 1,
+    "images": [
+      "/products/87d281f9-80b4-44a4-b4db-073224e23451.jpg"
+    ],
+    "featured": false,
+    "sort_order": 10,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "11",
+    "name_en": "White Cow Keychain",
+    "slug": "white-cow-keychain",
+    "description_en": "A tiny crochet cow with a red bow - clip it to your bag for instant cuteness overload.",
+    "price": 300,
+    "category": "accessories",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/2668fb56-fce4-4918-9092-43b51ab9b8ce.jpg"
+    ],
+    "featured": false,
+    "sort_order": 11,
+    "listed": true,
+    "created_at": "2026-02-24T10:04:14.599323+00:00"
+  },
+  {
+    "id": "d-giyu",
+    "name_en": "Giyu",
+    "slug": "giyu-tomioka-plushie",
+    "description_en": "Premium Demon Slayer inspired Giyu Tomioka doll. Expertly detailed with high-quality velvet yarn.",
+    "price": 2500,
+    "category": "plushies",
+    "collection": "anime",
+    "stock": 1,
+    "images": [
+      "/products/giyu-tomioka.jpg"
+    ],
+    "featured": true,
+    "sort_order": 12,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "d-bear",
+    "name_en": "Brown Cow",
+    "slug": "mustard-velvet-bear",
+    "description_en": "A precious mustard-colored bear made with ultra-soft velvet yarn. The ultimate huggable companion.",
+    "price": 850,
+    "category": "plushies",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/mustard-bear.jpg"
+    ],
+    "featured": true,
+    "sort_order": 13,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "d-totoro-s",
+    "name_en": "Stacked Totoro Duo",
+    "slug": "stacked-totoro-duo",
+    "description_en": "Two adorable Totoros stacked together. A unique collector's piece for Studio Ghibli lovers.",
+    "price": 950,
+    "category": "plushies",
+    "collection": "anime",
+    "stock": 1,
+    "images": [
+      "/products/totoro-stacked.jpg"
+    ],
+    "featured": false,
+    "sort_order": 14,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "d-cockatiel",
+    "name_en": "Cockatiel Buddy",
+    "slug": "cockatiel-buddy",
+    "description_en": "A round and fluffy cockatiel plushie with signature orange cheeks. Perfectly pocket-sized joy.",
+    "price": 750,
+    "category": "plushies",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/cockatiel-buddy.jpg"
+    ],
+    "featured": true,
+    "sort_order": 15,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "d-spiderman",
+    "name_en": "Spider-Man",
+    "slug": "spiderman-buddy",
+    "description_en": "Your friendly neighborhood Spider-Man, now in soft crochet form. Ready for any adventure.",
+    "price": 350,
+    "category": "plushies",
+    "collection": "characters",
+    "stock": 1,
+    "images": [
+      "/products/spiderman-buddy.jpg"
+    ],
+    "featured": false,
+    "sort_order": 16,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "b-heart",
+    "name_en": "Heart Envelope Pouch",
+    "slug": "heart-envelope-pouch",
+    "description_en": "A romantic hand-crocheted heart pouch. Perfectly sized for your essentials and precious items.",
+    "price": 850,
+    "category": "bags",
+    "collection": "accessories",
+    "stock": 1,
+    "images": [
+      "/products/heart-pouch.jpg"
+    ],
+    "featured": true,
+    "sort_order": 17,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "b-lattice",
+    "name_en": "Red Lattice Cross-body",
+    "slug": "red-lattice-bag",
+    "description_en": "An artisanal red lattice bag. Statement piece for any outfit, handcrafted with premium cotton yarn.",
+    "price": 1500,
+    "category": "bags",
+    "collection": "accessories",
+    "stock": 1,
+    "images": [
+      "/products/red-lattice-bag.jpg"
+    ],
+    "featured": true,
+    "sort_order": 18,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "a-whale-p",
+    "name_en": "Pink Whale Keychain",
+    "slug": "whale-pink",
+    "description_en": "A tiny pink whale charm for your keys or bag. Bring a splash of sea-side cuteness everywhere.",
+    "price": 300,
+    "category": "accessories",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/whale-pink.jpg"
+    ],
+    "featured": false,
+    "sort_order": 19,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "a-turtle-p",
+    "name_en": "Purple Dusk Turtle",
+    "slug": "turtle-purple",
+    "description_en": "A beautiful purple sea turtle keychain. Calm, round, and incredibly soft.",
+    "price": 450,
+    "category": "accessories",
+    "collection": "animals",
+    "stock": 1,
+    "images": [
+      "/products/turtle-purple.jpg"
+    ],
+    "featured": false,
+    "sort_order": 20,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "a-cat-p",
+    "name_en": "Batman",
+    "slug": "batman-cat",
+    "description_en": "Holiday special! A black cat inside a pumpkin. Spooky, cute, and ready for fall.",
+    "price": 3200,
+    "category": "accessories",
+    "collection": "holidays",
+    "stock": 1,
+    "images": [
+      "/products/pumpkin-cat.jpg"
+    ],
+    "featured": true,
+    "sort_order": 21,
+    "listed": true,
+    "created_at": "2026-02-24T18:43:55.789456+00:00"
+  },
+  {
+    "id": "c-floral-top",
+    "name_en": "Floral Mesh Top",
+    "slug": "floral-mesh-top",
+    "description_en": "A beautiful handcrafted floral mesh top. Perfect for breezy days and stylish layering.",
+    "price": 1800,
+    "category": "clothing",
+    "collection": "apparel",
+    "stock": 1,
+    "images": [
+      "/products/floral-mesh-top.jpeg",
+      "/products/floral-mesh-top-4.webp"
+    ],
+    "featured": true,
+    "sort_order": 22,
+    "listed": true,
+    "created_at": "2026-02-24T19:37:44.649612+00:00"
+  }
+]
