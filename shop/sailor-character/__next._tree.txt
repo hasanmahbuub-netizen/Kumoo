@@ -1,0 +1,9 @@
+:HL["/Kumoo/_next/static/chunks/07jgkbh0c83gc.css","style"]
+:HL["/Kumoo/_next/static/media/210fbd5353db8e66-s.p.2n49lp5xf74dq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kumoo/_next/static/media/c8e66d87fd42908b-s.p.2705ug_9bxc-8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Kumoo/_next/static/chunks/3fuqg5az0e8q3.css","style"]
+:HL["/Kumoo/_next/static/chunks/0szu79z7x5iyn.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"sailor-character","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"shop","h":64,"c":"$Q2"}]]
+0:{"b":"kaM3zRMptgN4xrxVOXGWI","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,35 @@
+2:"$Sreact.fragment"
+3:"/Kumoo/_next/static/chunks/1ir35d2-07tyn.js"
+4:"/Kumoo/_next/static/chunks/129tu2ox55kht.js"
+5:"/Kumoo/_next/static/chunks/2u9ar8heo-e2q.js"
+6:"/Kumoo/_next/static/chunks/16dr88jew2_7k.js"
+7:"/Kumoo/_next/static/chunks/39npuu1ags7md.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:"/Kumoo/_next/static/chunks/2qoa2cgufxa5i.js"
+f:I[68897,["$3","$4","$5","$6","$7","$e"],"DiaryPage"]
+10:I[68897,["$3","$4","$5","$6","$7","$e"],"PageTitle"]
+11:I[22016,["$3","$4","$5","$6","$7","$e"],""]
+12:I[68897,["$3","$4","$5","$6","$7","$e"],"TapedPhoto"]
+13:I[68897,["$3","$4","$5","$6","$7","$e"],"Storyboard"]
+14:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$3","$4","$5","$6","$7"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$3","$4","$5","$6","$7"],"$1a"]
+1c:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+:HL["/Kumoo/_next/static/chunks/3fuqg5az0e8q3.css","style"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"children":[["$","div",null,{"className":"rTp_mq_beside","children":[["$","div",null,{"children":[["$","p",null,{"className":"rTp_mq_small","children":"Open for Commissions"}],["$","$L10",null,{"children":"Dream it, we'll make it!"}],["$","div",null,{"className":"rTp_mq_text","children":[["$","p",null,{"children":"A giant strawberry backpack? A tiny plushie of your childhood pet? A chunky cardigan that feels like a warm hug? If you can dream it, we would love to bring it to life stitch by stitch!"}],["$","div",null,{"className":"rTp_mq_buttons","children":[["$","a",null,{"href":"https://wa.me/8801782656374?text=Inquiry:%20Custom%20Commission","target":"_blank","rel":"noopener noreferrer","className":"rTp_mq_button","children":"Message Studio"}],["$","$L11",null,{"href":"/shop","className":"rTp_mq_button","children":"Browse Archives"}]]}]]}]]}],["$","div",null,{"className":"rTp_mq_pile","children":[["$","$L12",null,{"src":"/Kumoo/products/batman-buddy.jpg","alt":"A crocheted plushie in a red suit and mask","caption":"requested: extra leggy","lines":7,"tilt":-3}],["$","$L12",null,{"src":"/Kumoo/products/floral-mesh-top.jpeg","alt":"A crocheted floral mesh top","caption":"took 3 attempts. worth it.","lines":7,"tilt":2.5,"tape":"teal"}],["$","$L12",null,{"src":"/Kumoo/products/red-lattice-bag.jpg","alt":"A red crocheted bag","caption":"perfect for summer ♡","lines":7,"tilt":-1}]]}]]}],["$","h2",null,{"className":"rTp_mq_gap","children":"How it works"}],["$","div",null,{"style":{"marginTop":"calc(1.5 * var(--line))"},"children":["$","$L13",null,{"frames":[{"src":"/Kumoo/render/board/panel-yarn.webp","name":"1. The Vision","text":"Send us your idea, sketches, or reference photos. We'll chat about colors and yarn types."},{"src":"/Kumoo/render/board/panel-tag.webp","name":"2. The Quote","text":"We'll provide a timeline and price based on the complexity and material costs."},{"src":"/Kumoo/render/board/panel-stitch.webp","name":"3. The Magic","text":"Once approved, we start stitching. We'll send you progress photos along the way."}]}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/Kumoo/_next/static/chunks/3fuqg5az0e8q3.css","precedence":"next"}],["$","script","script-0",{"src":"/Kumoo/_next/static/chunks/2qoa2cgufxa5i.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$c"}}]]
+1:[["children",{"s":"custom","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Custom Crochet Orders | KUMO"}],["$","meta","1",{"name":"description","content":"Commission a one-of-a-kind crochet plushie, amigurumi, or bag from KUMO. Share your idea on WhatsApp and we'll crochet it by hand, stitch by stitch."}],["$","meta","2",{"name":"keywords","content":"handmade crochet plushies,kawaii crochet amigurumi,luxury amigurumi plushies,premium chenille yarn plushies,handmade crochet tote bag,amigurumi,artisan stuffed animals,strawberry crochet keychain,handcrafted crochet gifts"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","5",{"rel":"canonical","href":"https://hasanmahbuub-netizen.github.io/Kumoo/custom"}],["$","meta","6",{"property":"og:title","content":"KUMO - Artisan Crochet Plushies"}],["$","meta","7",{"property":"og:description","content":"Handmade crochet plushies, amigurumi, and chenille tote bags and keychains, crocheted by hand."}],["$","meta","8",{"property":"og:url","content":"https://hasanmahbuub-netizen.github.io/Kumoo/"}],["$","meta","9",{"property":"og:site_name","content":"KUMO Studio"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://hasanmahbuub-netizen.github.io/Kumoo/logo-new.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"KUMO Brand Logo"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"KUMO - Artisan Crochet Plushies"}],["$","meta","18",{"name":"twitter:description","content":"Handmade crochet plushies, amigurumi, and chenille tote bags and keychains, crocheted by hand."}],["$","meta","19",{"name":"twitter:image","content":"https://hasanmahbuub-netizen.github.io/Kumoo/logo-new.png"}],["$","link","20",{"rel":"icon","href":"/Kumoo/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1c","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$c"}},"u":"$@1e","b":"kaM3zRMptgN4xrxVOXGWI"}
+16:null
+1e:true
+c:300
+c:C
+a:"$undefined"
+1d:"$undefined"
+17:"$undefined"

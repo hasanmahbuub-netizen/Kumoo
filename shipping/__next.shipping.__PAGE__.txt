@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/Kumoo/_next/static/chunks/1ir35d2-07tyn.js"
+4:"/Kumoo/_next/static/chunks/129tu2ox55kht.js"
+5:"/Kumoo/_next/static/chunks/2u9ar8heo-e2q.js"
+6:"/Kumoo/_next/static/chunks/16dr88jew2_7k.js"
+7:"/Kumoo/_next/static/chunks/39npuu1ags7md.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:"/Kumoo/_next/static/chunks/2qoa2cgufxa5i.js"
+f:I[68897,["$3","$4","$5","$6","$7","$e"],"DiaryPage"]
+10:I[68897,["$3","$4","$5","$6","$7","$e"],"PageTitle"]
+11:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5","$6","$7"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5","$6","$7"],"$17"]
+19:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+:HL["/Kumoo/_next/static/chunks/3fuqg5az0e8q3.css","style"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lf",null,{"children":[["$","$L10",null,{"children":"Shipping & Delivery"}],["$","p",null,{"className":"rTp_mq_text","children":"How your new soft companions travel from our studio to your doorstep."}],["$","div",null,{"className":"rTp_mq_columns rTp_mq_gap","children":[["$","section","inside",{"children":[["$","h2",null,{"children":"Inside the city"}],["$","dl",null,{"className":"rTp_mq_facts","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Delivery Time"}],["$","dd",null,{"children":"3-4 days"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Delivery Charge"}],["$","dd",null,{"children":[70," BDT"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Payment Method"}],["$","dd",null,{"children":["Cash on Delivery",["$","br",null,{}],"bKash"]}]]}]]}]]}],["$","section","outside",{"children":[["$","h2",null,{"children":"Outside the city"}],["$","dl",null,{"className":"rTp_mq_facts","children":[["$","div",null,{"children":[["$","dt",null,{"children":"Delivery Time"}],["$","dd",null,{"children":"5-7 days"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Delivery Charge"}],["$","dd",null,{"children":[120," BDT"]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Payment Method"}],["$","dd",null,{"children":["Advance Payment",["$","br",null,{}],"Required"]}]]}]]}]]}]]}],["$","section",null,{"className":"rTp_mq_text rTp_mq_gap","children":[["$","h2",null,{"children":"Important Note on Dispatch"}],["$","p",null,{"children":["The delivery times listed above apply from the day of dispatch. Because our items are meticulously handcrafted, please allow for a ",["$","strong",null,{"children":"crafting period"}]," before shipping. In-stock items ship within 2 days. Made-to-order items usually take ",["$","strong",null,{"children":"3–10 days"}]," to craft before dispatch, depending on the piece. Custom items need more time, depending on the design."]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/Kumoo/_next/static/chunks/3fuqg5az0e8q3.css","precedence":"next"}],["$","script","script-0",{"src":"/Kumoo/_next/static/chunks/2qoa2cgufxa5i.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+1:[["children",{"s":"shipping","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Shipping & Delivery | KUMO"}],["$","meta","1",{"name":"description","content":"How KUMO ships handmade crochet plushies - delivery times, charges and how to pay."}],["$","meta","2",{"name":"keywords","content":"handmade crochet plushies,kawaii crochet amigurumi,luxury amigurumi plushies,premium chenille yarn plushies,handmade crochet tote bag,amigurumi,artisan stuffed animals,strawberry crochet keychain,handcrafted crochet gifts"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","5",{"rel":"canonical","href":"https://hasanmahbuub-netizen.github.io/Kumoo/shipping"}],["$","meta","6",{"property":"og:title","content":"KUMO - Artisan Crochet Plushies"}],["$","meta","7",{"property":"og:description","content":"Handmade crochet plushies, amigurumi, and chenille tote bags and keychains, crocheted by hand."}],["$","meta","8",{"property":"og:url","content":"https://hasanmahbuub-netizen.github.io/Kumoo/"}],["$","meta","9",{"property":"og:site_name","content":"KUMO Studio"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://hasanmahbuub-netizen.github.io/Kumoo/logo-new.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"KUMO Brand Logo"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"KUMO - Artisan Crochet Plushies"}],["$","meta","18",{"name":"twitter:description","content":"Handmade crochet plushies, amigurumi, and chenille tote bags and keychains, crocheted by hand."}],["$","meta","19",{"name":"twitter:image","content":"https://hasanmahbuub-netizen.github.io/Kumoo/logo-new.png"}],["$","link","20",{"rel":"icon","href":"/Kumoo/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L19","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"kaM3zRMptgN4xrxVOXGWI"}
+13:null
+1b:true
+c:300
+c:C
+a:"$undefined"
+1a:"$undefined"
+14:"$undefined"

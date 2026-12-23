@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/Kumoo/_next/static/chunks/1ir35d2-07tyn.js"
+4:"/Kumoo/_next/static/chunks/129tu2ox55kht.js"
+5:"/Kumoo/_next/static/chunks/2u9ar8heo-e2q.js"
+6:"/Kumoo/_next/static/chunks/16dr88jew2_7k.js"
+7:"/Kumoo/_next/static/chunks/39npuu1ags7md.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:"$Sreact.suspense"
+f:"/Kumoo/_next/static/chunks/3jnyd2m96_h2e.js"
+10:I[20954,["$3","$4","$5","$6","$7","$f"],"SuccessClient"]
+11:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5","$6","$7"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5","$6","$7"],"$16"]
+18:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$e",null,{"fallback":["$","div",null,{"className":"min-h-screen pt-32 pb-24 flex items-center justify-center","children":["$","div",null,{"className":"layout-container relative z-10 max-w-lg","children":["$","div",null,{"className":"bg-white rounded-[40px] border-[1.5px] border-border shadow-tactile p-6 sm:p-10 text-center","children":[["$","p",null,{"className":"text-melon font-display font-bold text-[13px] uppercase tracking-[0.2em] mb-2","children":"One last step ✿"}],["$","h1",null,{"className":"font-display font-bold text-3xl sm:text-4xl text-kumo-dark mb-3","children":"Send us your order"}],["$","p",null,{"className":"text-kumo-dark/65 font-medium text-[13px] sm:text-sm leading-relaxed px-2","children":"Your message is nearly ready."}]]}]}]}],"children":["$","$L10",null,{}]}],[["$","script","script-0",{"src":"/Kumoo/_next/static/chunks/3jnyd2m96_h2e.js","async":true}]],["$","$L11",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$c"}}]]
+1:[["children",{"s":"success","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Send your order | KUMO"}],["$","meta","1",{"name":"description","content":"Send your order to KUMO Studio on WhatsApp."}],["$","meta","2",{"name":"keywords","content":"handmade crochet plushies,kawaii crochet amigurumi,luxury amigurumi plushies,premium chenille yarn plushies,handmade crochet tote bag,amigurumi,artisan stuffed animals,strawberry crochet keychain,handcrafted crochet gifts"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","meta","4",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","link","5",{"rel":"canonical","href":"https://hasanmahbuub-netizen.github.io/Kumoo/"}],["$","meta","6",{"property":"og:title","content":"KUMO - Artisan Crochet Plushies"}],["$","meta","7",{"property":"og:description","content":"Handmade crochet plushies, amigurumi, and chenille tote bags and keychains, crocheted by hand."}],["$","meta","8",{"property":"og:url","content":"https://hasanmahbuub-netizen.github.io/Kumoo/"}],["$","meta","9",{"property":"og:site_name","content":"KUMO Studio"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://hasanmahbuub-netizen.github.io/Kumoo/logo-new.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"KUMO Brand Logo"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"KUMO - Artisan Crochet Plushies"}],["$","meta","18",{"name":"twitter:description","content":"Handmade crochet plushies, amigurumi, and chenille tote bags and keychains, crocheted by hand."}],["$","meta","19",{"name":"twitter:image","content":"https://hasanmahbuub-netizen.github.io/Kumoo/logo-new.png"}],["$","link","20",{"rel":"icon","href":"/Kumoo/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L18","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$c"}},"u":"$@1a","b":"kaM3zRMptgN4xrxVOXGWI"}
+12:null
+1a:true
+c:300
+c:C
+a:"$undefined"
+19:"$undefined"
+13:"$undefined"

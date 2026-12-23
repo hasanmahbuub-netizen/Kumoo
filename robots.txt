@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /login
+
+Sitemap: https://hasanmahbuub-netizen.github.io/Kumoo/sitemap.xml
